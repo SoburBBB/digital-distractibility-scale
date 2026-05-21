@@ -244,7 +244,7 @@ project-2-digital-distractibility-scale/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/TanvirCCC/project-2-digital-distractibility-scale.git
+git clone https://github.com/SoburBBB/digital-distractibility-scale.git
 cd project-2-digital-distractibility-scale
 ```
 
